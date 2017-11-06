@@ -1,4 +1,4 @@
-`
+```
 Running migration: 1_migrations.js
  Deploying Migrations...
  ... 0x8950f04af2605e41c7ca2d28f125b0142ef2f5334382ecb37e25b2cdd2df178d
@@ -23,4 +23,4 @@ Running migration: 3_deploy_fr_contract.js
 Saving successful migration to network...
  ... 0x5d2a82f01ac299ef647d2f10192ad300930bfe8e40a2bd7290b7f76f3fbe4d32
 Saving artifacts...
-`
+```
