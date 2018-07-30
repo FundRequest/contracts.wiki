@@ -11,7 +11,7 @@ truffle migrate --network test --reset
 npm run build-contracts
 ```
 
-https://[kovan\.]?etherscan.io/verifyContract2
+https://(kovan\.)?etherscan.io/verifyContract2
 
 
 # Updating state of the new FundRequestContract
